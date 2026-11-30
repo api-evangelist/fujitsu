@@ -64,13 +64,17 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Fujitsu is a global Japanese information and communication technology (ICT) company offering a wide range of technology products, solutions, and services. It focuses on digital transformation, cloud, AI, and sustainability, serving enterprises, governments, and consumers worldwide. The company emphasizes innovation, security, and environmental responsibility across its portfolio, including computing, networking, and managed services.
+Fujitsu is a global information and communication technology (ICT) company offering a wide range of technology products, solutions, and services. It focuses on digital transformation, AI, cloud platforms, consulting, and managed infrastructure, serving enterprises, public sector, and various industries worldwide. The company emphasizes sustainability and social value in its operations.
 
-**Areas:** AI · Cloud · Consulting · Digital Workplace · Managed Infrastructure · Security · Network Services · Enterprise Technology
+**Areas:** Company · ICT · Cloud · AI · DigitalTransformation
 
 ## Fujitsu on APIs.io
 
 Everything profiled for Fujitsu is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/fujitsu/](https://apis.io/providers/fujitsu/)** — or go straight to one of the APIs or properties below.
+
+### APIs (1)
+
+- [Fujitsu API](https://apis.io/apis/fujitsu/fujitsu-api/) — Fujitsu provides various enterprise services but no public machine‑readable API specification was found.
 
 ### Published properties
 
@@ -82,56 +86,11 @@ Authentication, trust centre, and vulnerability disclosure.
 
 - [Fujitsu Domain Security](https://apis.io/security/fujitsu/fujitsu-domain-security/)
 
-## Where to find this API
-
-Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
-
-- [Website](https://global.fujitsu/en-global)
-- [Documentation](https://global.fujitsu/en-global)
-
 ## API Evangelist rating
 
-**Kin Score 5.3** — minimal · rubric 0.27.0 · scored 2026-11-30
+**Unrated** — no public website could be reached for this company, so there was almost nothing to measure and nothing a reader could check.
 
-| Facet | Score |
-|---|---|
-| Discoverability | 48.2 |
-| Contract quality | 0.0 |
-| Contract governance | 0.0 |
-| Operational transparency | 0.0 |
-| Developer ergonomics | 9.5 |
-| Access clarity | 0.0 |
-
-**Agent readiness 3.1** — human-only
-
-| Agent-readiness dimension | Result |
-|---|---|
-| Spec Presence | — |
-| Agentic Access | — |
-| Reversibility Documented | — |
-| MCP Server | documented (partial credit) |
-| Auth Clarity | — |
-| Idempotency | — |
-| Error Semantics | — |
-| OpenAPI Examples | — |
-| Rate Limit Signal | — |
-| Event Surface Described | — |
-| Agent Skills | — |
-| Well Known Catalog | — |
-| Consent Identity | — |
-| Agent Card | — |
-| Dry Run Mode | — |
-| Delegated Identity | — |
-| Protected Resource Metadata | — |
-| Dynamic Client Registration | — |
-| Agentic Commerce | — |
-| Pagination Ratio | na |
-| Operation Distinctiveness | na |
-| MCP Tool Quality | na |
-
-**Regulatory alignment 5.5** — Horizontal (data, software, accessibility, platform)
-
-The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/fujitsu/](https://apis.io/providers/fujitsu/).
+This is not a score of zero. No rating is published for this company. If that is wrong because something public exists that we missed, say so on this repository or email [info@apievangelist.com](mailto:info@apievangelist.com) and it will be re-run — free, and no justification needed.
 
 ## How this profile is made
 
